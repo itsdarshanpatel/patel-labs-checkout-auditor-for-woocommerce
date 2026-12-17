@@ -1,8 +1,8 @@
-# WooCommerce Checkout Auditor
+# Patel Labs Checkout Auditor for WooCommerce
 
 Free, read-only WooCommerce plugin that audits the checkout for things that lose sales.
 
-**Download:** [woocommerce-checkout-auditor.zip](./woocommerce-checkout-auditor.zip) (click the file, then "Download raw file"). Then in WordPress go to Plugins, Add New, Upload Plugin.
+**Download:** [patel-labs-checkout-auditor-for-woocommerce.zip](./patel-labs-checkout-auditor-for-woocommerce.zip) (click the file, then "Download raw file"). Then in WordPress go to Plugins, Add New, Upload Plugin.
 
 ## What it checks
 

@@ -1,14 +1,14 @@
-=== WooCommerce Checkout Auditor ===
+=== Patel Labs Checkout Auditor for WooCommerce ===
 Contributors: itsdarshanpatel
 Tags: woocommerce, checkout, audit, conversion, ecommerce
 Requires at least: 5.8
-Tested up to: 6.8
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Free, read-only WooCommerce checkout audit: payments, guest checkout, test mode, fields, shipping, tax, emails, failed orders and product data, with a score and fixes.
+Free, read-only WooCommerce checkout audit: payments, shipping, tax, emails and failed orders, with a score and fixes.
 
 == Description ==
 
