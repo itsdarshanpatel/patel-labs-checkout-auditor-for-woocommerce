@@ -1,8 +1,8 @@
-# Patel Labs Checkout Auditor for WooCommerce
+# Speedwright Checkout Auditor for WooCommerce
 
 Free, read-only WooCommerce plugin that audits the checkout for things that lose sales.
 
-**Download:** [patel-labs-checkout-auditor-for-woocommerce.zip](./patel-labs-checkout-auditor-for-woocommerce.zip) (click the file, then "Download raw file"). Then in WordPress go to Plugins, Add New, Upload Plugin.
+**Download:** [speedwright-checkout-auditor-for-woocommerce.zip](./speedwright-checkout-auditor-for-woocommerce.zip) (click the file, then "Download raw file"). Then in WordPress go to Plugins, Add New, Upload Plugin.
 
 ## What it checks
 

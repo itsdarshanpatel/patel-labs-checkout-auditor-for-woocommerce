@@ -1,4 +1,4 @@
-=== Patel Labs Checkout Auditor for WooCommerce ===
+=== Speedwright Checkout Auditor for WooCommerce ===
 Contributors: itsdarshanpatel
 Tags: woocommerce, checkout, audit, conversion, ecommerce
 Requires at least: 5.8

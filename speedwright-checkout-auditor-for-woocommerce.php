@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       Patel Labs Checkout Auditor for WooCommerce
+ * Plugin Name:       Speedwright Checkout Auditor for WooCommerce
  * Plugin URI:        https://itsdarshanpatel.com/portfolio/
  * Description:       Free, read-only WooCommerce checkout audit: payments, guest checkout, test mode, fields, shipping, tax, emails, failed orders and product data, with a score and fixes.
  * Version:           1.0.0
@@ -10,9 +10,9 @@
  * Author URI:        https://itsdarshanpatel.com
  * License:           GPL v2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       patel-labs-checkout-auditor-for-woocommerce
+ * Text Domain:       speedwright-checkout-auditor-for-woocommerce
  *
- * @package Patel_Labs_Checkout_Auditor_for_WooCommerce
+ * @package Speedwright_Checkout_Auditor_for_WooCommerce
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
